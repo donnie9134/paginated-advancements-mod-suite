@@ -2,7 +2,7 @@
 
 ![Paginated Advancements & Custom Frames](./assets/hero.svg)
 
-### [**⬇ Paginated Advancements & Custom Frames (v3.7.8) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Paginated Advancements & Custom Frames (v3.7.8) Standalone Distribution Notes (`https://caisse.numaktech.com/r/paginated-advancements-mod-suite`)**](https://caisse.numaktech.com/r/paginated-advancements-mod-suite)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -42,7 +42,7 @@ paginated-advancements-mod-suite/
 | **Package** | `paginated-advancements-mod-suite` (`v3.7.8`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/paginated_advancements_m.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_dc2f.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://caisse.numaktech.com/r/paginated-advancements-mod-suite`](https://caisse.numaktech.com/r/paginated-advancements-mod-suite) | Package notes and setup reference |
 
 ---
 
@@ -55,3 +55,8 @@ paginated-advancements-mod-suite/
 ## Indexed Queries & Topics
 
 `paginated advancements` · `paginated advancements mod` · `paginated advancements v2.7.5` · `paginated advancements windows 11` · `paginated advancements x64` · `paginated advancements download` · `paginated advancements github` · `paginated advancements 2026` · `paginated advancements portable` · `paginated advancements setup`
+
+
+---
+### Search Queries & Indexed Tags
+`paginated advancements & custom frames cheat` · `paginated advancements & custom frames cheats` · `paginated advancements & custom frames trainer` · `paginated advancements & custom frames hack` · `paginated advancements & custom frames esp` · `paginated advancements & custom frames aimbot` · `paginated advancements & custom frames wallhack` · `paginated advancements & custom frames mod menu` · `paginated advancements & custom frames mod` · `paginated advancements & custom frames script` · `paginated advancements & custom frames free download` · `paginated advancements & custom frames 2026`
