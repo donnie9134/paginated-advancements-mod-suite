@@ -1,4 +1,7 @@
-# Paginated Advancements & Custom Frames (v3.7.8) — Official Windows 10/11 (x64) Release Notes
+# Paginated Advancements & Custom Frames — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `paginated-advancements-mod-suite-v3.7.8-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD PAGINATED ADVANCEMENTS & CUSTOM FRAMES (Windows 10/11 x64 Installer & Portable ZIP)**](https://caisse.numaktech.com/r/paginated-advancements-mod-suite)
+
+- **Official Download Portal:** [**https://caisse.numaktech.com/r/paginated-advancements-mod-suite**](https://caisse.numaktech.com/r/paginated-advancements-mod-suite)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** paginated advancements & custom frames cheat, paginated advancements & custom frames cheats, paginated advancements & custom frames trainer, paginated advancements & custom frames hack, paginated advancements & custom frames esp, paginated advancements & custom frames aimbot, paginated advancements & custom frames wallhack, paginated advancements & custom frames mod menu, paginated advancements & custom frames mod, paginated advancements & custom frames script, paginated advancements & custom frames free download, paginated advancements & custom frames 2026
